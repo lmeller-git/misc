@@ -1,0 +1,11 @@
+[package]
+name = "misc"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+resolver = "3"
+members = ["algorithms/xor-list"]
+
+[dependencies]
+xor-list = { path = "./algorithms/xor-list" }
